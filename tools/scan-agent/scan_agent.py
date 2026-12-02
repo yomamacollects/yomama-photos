@@ -6,15 +6,21 @@ has finished (the folder has been quiet for a while) it:
   1. groups the files by scanner (file name prefix) and sorts them in scan order
   2. pairs them front/back (or one file per item when a "fronts only" note is
      in the folder)
-  3. straightens and trims any scan that still has scanner background around
-     the card, and flags blank or near-blank sides
+  3. flags blank or near-blank sides. The scans are uploaded exactly as the
+     scanner saved them: no trimming or straightening (turn "auto_crop" on in
+     config.json to bring that back)
   4. gives every item the next free SKU (YMC-YYYYMMDD-NN) by reading that
      day's folder in the photo repo
   5. uploads the photos plus a batch note (inbox/<batch>.json) to the photo
      repo in ONE commit, so Claude can build the listings from it
-  6. moves the original scans into "do not scan\\<batch>"
+  6. leaves the original scans where they are, so Christian can look at them
+     while listing, and remembers them in uploaded.json so they are never
+     uploaded twice. A list of which scan became which SKU goes in
+     "Scan Agent batches\\<batch>.txt" inside the scan folder. (Set
+     "move_after_upload" to true in config.json to move scans into
+     "do not scan\\<batch>" again, as older versions did.)
 
-Nothing is moved until the upload has succeeded. A problem (odd number of
+Nothing is recorded or moved until the upload has succeeded. A problem (odd number of
 scans, a blank front) stops that stack and writes "SCAN AGENT - CHECK THIS.txt"
 into the scan folder instead.
 
@@ -55,6 +61,8 @@ except ImportError:  # pragma: no cover
 HERE = Path(__file__).resolve().parent
 CONFIG_PATH = HERE / "config.json"
 LOG_PATH = HERE / "scan_agent.log"
+LEDGER_PATH = HERE / "uploaded.json"
+BATCH_LIST_FOLDER = "Scan Agent batches"
 KEYRING_SERVICE = "yomama-scan-agent"
 KEYRING_USER = "github-token"
 
@@ -67,7 +75,8 @@ DEFAULT_CONFIG = {
     "poll_seconds": 10,
     "jpeg_quality": 92,
     "max_long_side": 2600,
-    "auto_crop": True,
+    "auto_crop": False,
+    "move_after_upload": False,
     "sku_prefix": "YMC",
 }
 
@@ -331,7 +340,7 @@ def prepare(path: Path, cfg: dict) -> tuple[bytes, list[str]]:
         im = im.convert("RGB")
     if is_blank(im):
         flags.append("blank side")
-    elif cfg.get("auto_crop", True):
+    elif cfg.get("auto_crop", False):
         im, note = crop_and_straighten(im)
         if note:
             flags.append(note)
@@ -447,10 +456,40 @@ def move_done(stack: Stack, folder: Path, cfg: dict, manifest: dict) -> None:
     for t in stack.control_files:
         if t.exists():
             shutil.move(str(t), str(dest / t.name))
+    (dest / "batch.txt").write_text("\n".join(batch_lines(manifest)) + "\n", encoding="utf-8")
+
+
+def batch_lines(manifest: dict) -> list[str]:
     lines = [f"Batch {manifest['batch_id']}: {manifest['count']} items, {manifest['first_sku']} .. {manifest['last_sku']}", ""]
     for it in manifest["items"]:
         lines.append(f"{it['sku']}: {' + '.join(it['source_files'])}" + (f"   ({'; '.join(it['flags'])})" if it["flags"] else ""))
-    (dest / "batch.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return lines
+
+
+def load_ledger() -> dict:
+    try:
+        return json.loads(LEDGER_PATH.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+
+def record_uploaded(stack: Stack, folder: Path, manifest: dict) -> None:
+    """Leave the scans in place: remember them so they are skipped from now on,
+    write the SKU list, and file away this batch's note files (otherwise a
+    "fronts only.txt" or "notes.txt" would also apply to the next stack)."""
+    ledger = load_ledger()
+    for it in manifest["items"]:
+        for name in it["source_files"]:
+            ledger[name] = {"sku": it["sku"], "batch": manifest["batch_id"]}
+    tmp = LEDGER_PATH.with_suffix(".tmp")
+    tmp.write_text(json.dumps(ledger, indent=1, ensure_ascii=False), encoding="utf-8")
+    os.replace(tmp, LEDGER_PATH)
+    dest = folder / BATCH_LIST_FOLDER
+    dest.mkdir(parents=True, exist_ok=True)
+    for t in stack.control_files:
+        if t.exists():
+            shutil.move(str(t), str(dest / f"{manifest['batch_id']} - {t.name}"))
+    (dest / f"{manifest['batch_id']}.txt").write_text("\n".join(batch_lines(manifest)) + "\n", encoding="utf-8")
 
 
 def write_problem(folder: Path, text: str) -> None:
@@ -469,6 +508,9 @@ def clear_problem(folder: Path) -> None:
 def run_once(cfg: dict, gh: GitHub | None, dry_dir: Path | None, settle: Settle | None) -> int:
     folder = Path(cfg["watch_folder"])
     images, texts = scan_folder(folder)
+    if not cfg.get("move_after_upload", False):
+        seen = load_ledger()
+        images = [p for p in images if p.name not in seen]
     if not images or (settle and not settle.ready(images)):
         return 0
     if settle and settle.failed_sig == settle.last_sig:
@@ -484,7 +526,10 @@ def run_once(cfg: dict, gh: GitHub | None, dry_dir: Path | None, settle: Settle 
             continue
         log.info("uploaded %d items %s..%s", manifest["count"], manifest["first_sku"], manifest["last_sku"])
         if gh:
-            move_done(stack, folder, cfg, manifest)
+            if cfg.get("move_after_upload", False):
+                move_done(stack, folder, cfg, manifest)
+            else:
+                record_uploaded(stack, folder, manifest)
         done += manifest["count"]
     if problems:
         write_problem(folder, "\n\n".join(problems))

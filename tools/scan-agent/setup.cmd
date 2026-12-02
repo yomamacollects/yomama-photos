@@ -55,7 +55,7 @@ start "" "%PYW%" "%~dp0scan_agent.py"
 echo.
 echo All set. The Scan Agent is running now and starts by itself every time you sign in.
 echo Scan into E:\Scans\Claude Scans as usual. About 90 seconds after the last page,
-echo the photos are uploaded and the scans move into "do not scan".
+echo the photos are uploaded and the scans stay in the folder for you to look at.
 echo Its diary is scan_agent.log in this folder.
 echo.
 pause

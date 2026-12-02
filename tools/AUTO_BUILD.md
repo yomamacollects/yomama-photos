@@ -10,8 +10,10 @@
    * `notes` are Christian's own notes for the batch (condition overrides,
      prices). Apply them for this batch only.
    * `flags` such as "blank side" or "straightened" go in the check list.
-3. Orientation check (the scanner straightens and crops, but can't tell up
-   from down): look at every front and back. Any photo upside down or
+3. Orientation check (photos are uploaded exactly as scanned: since
+   2026-12-02 the agent no longer trims or straightens, so expect some
+   scanner background and a slight tilt; never crop them. The scanner can't
+   tell up from down): look at every front and back. Any photo upside down or
    sideways (a horizontal card should stay landscape) gets
    `python tools/listing/fix_orientation.py <90|180|270> <files>` and is
    committed back to main under the same name before building. Also make sure
