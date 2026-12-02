@@ -1,0 +1,1221 @@
+{
+  "batch_id": "20261201-213405-016512_1",
+  "created_local": "2026-12-01T21:34:05",
+  "created_utc": "2026-12-02T02:37:26+00:00",
+  "date_folder": "2026-12-01",
+  "mode": "pairs",
+  "scanner_prefix": "016512_1_",
+  "notes": "",
+  "count": 98,
+  "first_sku": "YMC-20261201-01",
+  "last_sku": "YMC-20261201-98",
+  "items": [
+    {
+      "sku": "YMC-20261201-01",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-01_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-01_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210203818.jpg",
+        "016512_1_2026210203833.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-02",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-02_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-02_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210204037.jpg",
+        "016512_1_2026210204052.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-03",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-03_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-03_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210204208.jpg",
+        "016512_1_2026210204209.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-04",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-04_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-04_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210204349.jpg",
+        "016512_1_2026210204365.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-05",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-05_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-05_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210204490.jpg",
+        "016512_1_2026210204505.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-06",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-06_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-06_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210204646.jpg",
+        "016512_1_2026210204661.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-07",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-07_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-07_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210204787.jpg",
+        "016512_1_2026210204802.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-08",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-08_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-08_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210204912.jpg",
+        "016512_1_2026210204927.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-09",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-09_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-09_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210205037.jpg",
+        "016512_1_2026210205052.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-10",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-10_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-10_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210205177.jpg",
+        "016512_1_2026210205193.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-11",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-11_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-11_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210205319.jpg",
+        "016512_1_2026210205333.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-12",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-12_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-12_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210205475.jpg",
+        "016512_1_2026210205490.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-13",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-13_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-13_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210205615.jpg",
+        "016512_1_2026210205630.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-14",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-14_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-14_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210205756.jpg",
+        "016512_1_2026210205771.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-15",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-15_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-15_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210205897.jpg",
+        "016512_1_2026210205911.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-16",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-16_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-16_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210206052.jpg",
+        "016512_1_2026210206068.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-17",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-17_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-17_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210206208.jpg",
+        "016512_1_2026210206209.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-18",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-18_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-18_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210206333.jpg",
+        "016512_1_2026210206349.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-19",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-19_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-19_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210206474.jpg",
+        "016512_1_2026210206490.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-20",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-20_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-20_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210206615.jpg",
+        "016512_1_2026210206630.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-21",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-21_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-21_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210206818.jpg",
+        "016512_1_2026210206833.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-22",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-22_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-22_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210206974.jpg",
+        "016512_1_2026210206990.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-23",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-23_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-23_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210207130.jpg",
+        "016512_1_2026210207131.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-24",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-24_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-24_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210207287.jpg",
+        "016512_1_2026210207302.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-25",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-25_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-25_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210207458.jpg",
+        "016512_1_2026210207459.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-26",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-26_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-26_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210207615.jpg",
+        "016512_1_2026210207616.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-27",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-27_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-27_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210207771.jpg",
+        "016512_1_2026210207787.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-28",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-28_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-28_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210207943.jpg",
+        "016512_1_2026210207958.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-29",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-29_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-29_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210208443.jpg",
+        "016512_1_2026210208458.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-30",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-30_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-30_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210209021.jpg",
+        "016512_1_2026210209037.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-31",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-31_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-31_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210209193.jpg",
+        "016512_1_2026210209208.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-32",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-32_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-32_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210209349.jpg",
+        "016512_1_2026210209365.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-33",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-33_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-33_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210209521.jpg",
+        "016512_1_2026210209537.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-34",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-34_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-34_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210209896.jpg",
+        "016512_1_2026210209897.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-35",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-35_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-35_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210210037.jpg",
+        "016512_1_2026210210052.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-36",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-36_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-36_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210210162.jpg",
+        "016512_1_2026210210177.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-37",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-37_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-37_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210210474.jpg",
+        "016512_1_2026210210490.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-38",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-38_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-38_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210210896.jpg",
+        "016512_1_2026210210927.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-39",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-39_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-39_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210211256.jpg",
+        "016512_1_2026210211271.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-40",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-40_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-40_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210211505.jpg",
+        "016512_1_2026210211506.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-41",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-41_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-41_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210211708.jpg",
+        "016512_1_2026210211724.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-42",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-42_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-42_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210211990.jpg",
+        "016512_1_2026210211991.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-43",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-43_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-43_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210212193.jpg",
+        "016512_1_2026210212209.jpg"
+      ],
+      "flags": [
+        "front: straightened -0.5 deg",
+        "back: straightened -0.3 deg"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-44",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-44_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-44_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210212521.jpg",
+        "016512_1_2026210212537.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-45",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-45_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-45_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210212708.jpg",
+        "016512_1_2026210212724.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-46",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-46_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-46_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210212974.jpg",
+        "016512_1_2026210213271.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-47",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-47_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-47_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210213505.jpg",
+        "016512_1_2026210213755.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-48",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-48_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-48_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210214162.jpg",
+        "016512_1_2026210214458.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-49",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-49_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-49_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210214662.jpg",
+        "016512_1_2026210214927.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-50",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-50_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-50_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210215130.jpg",
+        "016512_1_2026210215349.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-51",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-51_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-51_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210215599.jpg",
+        "016512_1_2026210215849.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-52",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-52_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-52_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210216052.jpg",
+        "016512_1_2026210216287.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-53",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-53_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-53_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210216428.jpg",
+        "016512_1_2026210216443.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-54",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-54_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-54_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210216646.jpg",
+        "016512_1_2026210216662.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-55",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-55_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-55_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210216927.jpg",
+        "016512_1_2026210217224.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-56",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-56_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-56_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210217458.jpg",
+        "016512_1_2026210217740.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-57",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-57_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-57_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210217943.jpg",
+        "016512_1_2026210217958.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-58",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-58_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-58_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210218193.jpg",
+        "016512_1_2026210218208.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-59",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-59_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-59_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210218349.jpg",
+        "016512_1_2026210218365.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-60",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-60_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-60_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210218506.jpg",
+        "016512_1_2026210218521.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-61",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-61_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-61_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210218693.jpg",
+        "016512_1_2026210218724.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-62",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-62_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-62_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210218865.jpg",
+        "016512_1_2026210218880.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-63",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-63_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-63_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210219021.jpg",
+        "016512_1_2026210219037.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-64",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-64_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-64_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210219177.jpg",
+        "016512_1_2026210219193.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-65",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-65_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-65_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210219412.jpg",
+        "016512_1_2026210219427.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-66",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-66_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-66_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210219568.jpg",
+        "016512_1_2026210219583.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-67",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-67_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-67_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210219724.jpg",
+        "016512_1_2026210219740.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-68",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-68_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-68_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210219880.jpg",
+        "016512_1_2026210219896.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-69",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-69_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-69_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210220146.jpg",
+        "016512_1_2026210220177.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-70",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-70_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-70_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210220474.jpg",
+        "016512_1_2026210220505.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-71",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-71_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-71_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210220693.jpg",
+        "016512_1_2026210220709.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-72",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-72_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-72_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210220880.jpg",
+        "016512_1_2026210220896.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-73",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-73_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-73_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210221052.jpg",
+        "016512_1_2026210221084.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-74",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-74_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-74_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210221396.jpg",
+        "016512_1_2026210221427.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-75",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-75_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-75_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210221724.jpg",
+        "016512_1_2026210221755.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-76",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-76_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-76_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210221927.jpg",
+        "016512_1_2026210221958.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-77",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-77_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-77_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210222115.jpg",
+        "016512_1_2026210222146.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-78",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-78_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-78_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210222333.jpg",
+        "016512_1_2026210222365.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-79",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-79_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-79_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210222584.jpg",
+        "016512_1_2026210222585.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-80",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-80_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-80_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210222740.jpg",
+        "016512_1_2026210222741.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-81",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-81_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-81_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210222912.jpg",
+        "016512_1_2026210222913.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-82",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-82_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-82_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210223052.jpg",
+        "016512_1_2026210223053.jpg"
+      ],
+      "flags": [
+        "front: trimmed background"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-83",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-83_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-83_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210223193.jpg",
+        "016512_1_2026210223397.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-84",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-84_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-84_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210223398.jpg",
+        "016512_1_2026210223615.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-85",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-85_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-85_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210223630.jpg",
+        "016512_1_2026210223818.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-86",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-86_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-86_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210223834.jpg",
+        "016512_1_2026210224052.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-87",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-87_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-87_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210224068.jpg",
+        "016512_1_2026210224084.jpg"
+      ],
+      "flags": [
+        "front: straightened -0.3 deg"
+      ]
+    },
+    {
+      "sku": "YMC-20261201-88",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-88_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-88_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210224193.jpg",
+        "016512_1_2026210224194.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-89",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-89_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-89_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210224318.jpg",
+        "016512_1_2026210224506.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-90",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-90_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-90_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210224521.jpg",
+        "016512_1_2026210224771.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-91",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-91_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-91_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210224990.jpg",
+        "016512_1_2026210225194.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-92",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-92_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-92_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210225380.jpg",
+        "016512_1_2026210225381.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-93",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-93_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-93_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210225506.jpg",
+        "016512_1_2026210225521.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-94",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-94_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-94_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210225630.jpg",
+        "016512_1_2026210225631.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-95",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-95_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-95_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210225740.jpg",
+        "016512_1_2026210225755.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-96",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-96_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-96_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210225880.jpg",
+        "016512_1_2026210226099.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-97",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-97_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-97_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210226302.jpg",
+        "016512_1_2026210226349.jpg"
+      ],
+      "flags": []
+    },
+    {
+      "sku": "YMC-20261201-98",
+      "photos": [
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-98_1.jpg",
+        "https://raw.githubusercontent.com/yomamacollects/yomama-photos/main/2026-12-01/YMC-20261201-98_2.jpg"
+      ],
+      "source_files": [
+        "016512_1_2026210226787.jpg",
+        "016512_1_2026210226818.jpg"
+      ],
+      "flags": [
+        "back: trimmed background"
+      ]
+    }
+  ]
+}
