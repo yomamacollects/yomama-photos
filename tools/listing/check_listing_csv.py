@@ -153,6 +153,10 @@ def check_row(row: dict, rep: Report, now, allow_blank_ill, urls, seen):
             rep.fail(w, f"ScheduleTime {g('ScheduleTime')} GMT is already past")
         elif st > now + dt.timedelta(days=21):
             rep.fail(w, "ScheduleTime is more than 21 days out")
+        elif st < now + dt.timedelta(days=6):
+            # Standing rule (Christian, 2026-12-24): go-live is 7 days after the
+            # CSV is built, rounded up to the next full hour (was 48 hours).
+            rep.warn(w, "ScheduleTime is under 7 days out; the rule is build time + 7 days, next full hour")
         if st.minute or st.second:
             rep.warn(w, "ScheduleTime is not on a full hour")
     except ValueError:

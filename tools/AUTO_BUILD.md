@@ -26,6 +26,8 @@
    identifying each card, run
    `python tools/listing/zoom_crops.py <tmp> --manifest inbox/<batch>.json`
    and read the enlarged crops, not only the full scan.
+   ScheduleTime is 7 days after the CSV is built, rounded up to the next
+   full hour, in GMT (standing rule since 2026-12-24; it was 48 hours).
 5. Run `python tools/listing/check_listing_csv.py <group CSVs> <ALL CSV> --check-urls`.
    It must exit 0. Fix every FAIL; justify every BLANK line in the check list.
 6. Save the CSVs and summary under `/mnt/project-files/listings/`, post them
