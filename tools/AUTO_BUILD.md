@@ -28,6 +28,10 @@
    and read the enlarged crops, not only the full scan.
    ScheduleTime is 7 days after the CSV is built, rounded up to the next
    full hour, in GMT (standing rule since 2026-12-24; it was 48 hours).
+   Description (Christian, 2026-12-29): the bold summary line says what the
+   item is (title details, number, set, maker, year, language) and nothing
+   about condition: no tier, grade or flaw. Condition goes only in
+   ConditionID / Card Condition, and in the summary table for Christian.
 5. Run `python tools/listing/check_listing_csv.py <group CSVs> <ALL CSV> --check-urls`.
    It must exit 0. Fix every FAIL; justify every BLANK line in the check list.
 6. Save the CSVs and summary under `/mnt/project-files/listings/`, post them

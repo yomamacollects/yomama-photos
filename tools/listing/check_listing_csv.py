@@ -28,6 +28,17 @@ DESC_LINES = (
     "Please see photos for condition and feel free to ask any questions!",
 )
 CONDITION_COL = "CD:Card Condition - (ID: 40001)"
+# Christian 2026-12-29: condition lives only in ConditionID / Card Condition, never in the
+# description (a wrong grade there contradicts the field). Fixed "see photos for condition"
+# line is removed before this runs.
+DESC_CONDITION_RE = re.compile(
+    r"\b(near[\s-]*mint|gem[\s-]*mint|mint|nm|lp|mp|hp|nm-m|lightly[\s-]*played|moderately[\s-]*played|"
+    r"heavily[\s-]*played|played|excellent|very[\s-]*good|poor|damaged|ungraded|raw|graded|"
+    r"condition|whitening|whitened|crease[sd]?|creasing|scratch(?:es|ed)?|scuff(?:s|ed)?|"
+    r"dents?|dented|ding(?:s|ed)?|chipped|chipping|wear|worn|edgewear|stain(?:s|ed)?|"
+    r"bent|bend|fading|faded|yellowing|soft[\s-]*corners?|flaws?|clean|pristine|flawless)\b",
+    re.I,
+)
 CARD_CONDITIONS = {
     "183454": {"400010", "400015", "400016", "400017"},
     "183050": {"400010", "400011", "400012", "400013"},
@@ -66,7 +77,8 @@ class Report:
         self.warns.append(f"WARN {where}: {msg}")
 
 
-def check_file(path: str, rep: Report, now: dt.datetime, allow_blank_ill: set[str], urls: list[str]) -> list[dict]:
+def check_file(path: str, rep: Report, now: dt.datetime, allow_blank_ill: set[str], urls: list[str],
+               allow_desc_words: set[str] = frozenset()) -> list[dict]:
     with open(path, newline="", encoding="utf-8-sig") as f:
         rows = list(csv.reader(f))
     name = path.rsplit("/", 1)[-1]
@@ -88,11 +100,11 @@ def check_file(path: str, rep: Report, now: dt.datetime, allow_blank_ill: set[st
         out.append({h: (r[k] if k < len(r) else "") for k, h in enumerate(header)})
     seen = set()
     for row in out:
-        check_row(row, rep, now, allow_blank_ill, urls, seen)
+        check_row(row, rep, now, allow_blank_ill, urls, seen, allow_desc_words)
     return out
 
 
-def check_row(row: dict, rep: Report, now, allow_blank_ill, urls, seen):
+def check_row(row: dict, rep: Report, now, allow_blank_ill, urls, seen, allow_desc_words=frozenset()):
     sku = row.get("CustomLabel", "")
     w = sku or "(no SKU)"
     cat = row.get("*Category", "")
@@ -179,6 +191,16 @@ def check_row(row: dict, rep: Report, now, allow_blank_ill, urls, seen):
     d = g("*Description")
     if not d.startswith("<p><b>") or any(x not in d for x in DESC_LINES):
         rep.fail(w, "description must open with a bold summary and contain both thank-you lines")
+    if sku not in allow_desc_words:
+        rest = d
+        for x in DESC_LINES:
+            rest = rest.replace(x, "")
+        rest = re.sub(r"<[^>]+>", " ", rest)
+        hits = sorted({m.group(0) for m in DESC_CONDITION_RE.finditer(rest)})
+        if hits:
+            rep.fail(w, f"description states condition {hits}: condition goes only in ConditionID/"
+                        "Card Condition (if a word is part of the item's real name, pass "
+                        "--allow-desc-word SKU)")
 
     # condition
     if cat in CARD_CONDITIONS:
@@ -257,13 +279,16 @@ def main():
     ap.add_argument("files", nargs="+")
     ap.add_argument("--check-urls", action="store_true")
     ap.add_argument("--allow-blank-illustrator", default="", help="comma-separated SKUs with no printed artist")
+    ap.add_argument("--allow-desc-word", default="",
+                    help="comma-separated SKUs whose item name itself contains a condition word")
     ap.add_argument("--now", help="pretend time (UTC ISO) for re-checking old files")
     a = ap.parse_args()
     now = dt.datetime.fromisoformat(a.now.replace("Z", "+00:00")) if a.now else dt.datetime.now(dt.timezone.utc)
     allow = {s.strip() for s in a.allow_blank_illustrator.split(",") if s.strip()}
+    allow_desc = {s.strip() for s in a.allow_desc_word.split(",") if s.strip()}
     rep, urls, n = Report(), [], 0
     for f in a.files:
-        n += len(check_file(f, rep, now, allow, urls))
+        n += len(check_file(f, rep, now, allow, urls, allow_desc))
     if a.check_urls:
         check_urls(urls, rep)
     for line in rep.info:
